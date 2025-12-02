@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'That That New Pixel';
+  src: local('That That New Pixel');
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --color-oak-green: 139 157 131;
+    --color-oak-brown: 139 111 71;
+    --color-cream: 255 248 240;
+    --color-warm-beige: 245 237 224;
+    --color-soft-sage: 168 184 159;
+    --color-acorn: 160 130 109;
+    --color-forest: 76 101 73;
+    --color-amber: 217 154 76;
+  }
+
+  body {
+    @apply bg-[rgb(var(--color-cream))] text-gray-800;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+  }
+
+  h1 {
+    font-family: 'That That New Pixel', 'Press Start 2P', monospace;
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  h2 {
+    font-family: 'That That New Pixel', 'Press Start 2P', monospace;
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  h3 {
+    font-family: 'That That New Pixel', 'Press Start 2P', monospace;
+    font-size: 1.75rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  h4 {
+    font-family: 'That That New Pixel', 'Press Start 2P', monospace;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  p {
+    font-size: 1.125rem;
+    line-height: 1.75;
+  }
+
+  button {
+    font-size: 1rem;
+    font-weight: 500;
+  }
+
+  .reading-text {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.5rem;
+    line-height: 2;
+    letter-spacing: 0.02em;
+  }
+
+  .dark-mode {
+    @apply bg-gray-900 text-gray-100;
+  }
+
+  .oak-pattern {
+    background-image: 
+      radial-gradient(circle at 20% 80%, rgba(168, 184, 159, 0.1) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(139, 157, 131, 0.1) 0%, transparent 50%);
+  }
+}
